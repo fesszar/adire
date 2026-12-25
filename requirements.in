@@ -1,0 +1,10 @@
+# Building from the UFO sources (make build)
+fontmake>=3.9.0
+gftools>=0.9.54
+# Drawing the fonts from the Python scripts (make draw)
+fonttools>=4.50
+skia-pathops
+uharfbuzz
+numpy
+extractor
+ufoLib2

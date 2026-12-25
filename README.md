@@ -14,20 +14,23 @@ Italic, Regular
 
 ## Building
 
-The letters are drawn by the Python scripts in `scripts/irawo/`. To draw the fonts again from them:
+`sources/` holds the UFO sources, with the kerning and the mark and tnum features. To build the fonts from them
+with Google Fonts' builder:
 
 ```
-pip install -r requirements.txt
-python scripts/irawo/build.py --family adire --gf --version 1.000 --out fonts/ttf
+make build
 ```
 
-`sources/` holds UFOs exported from those fonts, with the kerning and the mark and tnum features, so the
-fonts can also be built with fontmake. The outlines are already quadratic and have no overlaps, so
-fontmake keeps them as they are:
+This sets up a Python environment from `requirements.txt` and runs `gftools builder sources/config.yaml`. The
+outlines are already quadratic and have no overlaps, so the config tells the builder to keep them as they are.
+
+The letters themselves are drawn by the Python scripts in `scripts/irawo/`. To draw the fonts again from them:
 
 ```
-fontmake -u sources/*.ufo -o ttf --keep-overlaps --keep-direction --output-dir fonts/ttf
+make draw
 ```
+
+`make test` checks the fonts with fontspector, and `make proof` makes HTML proofs in `out/proof/`.
 
 ## Author
 

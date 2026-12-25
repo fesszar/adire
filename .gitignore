@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 /build/
 /venv/
+build.stamp
+out/
+venv/

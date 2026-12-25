@@ -5,3 +5,11 @@ familyName: Adire
 buildVariable: false
 buildOTF: false
 buildWebfont: false
+reverseOutlineDirection: false
+removeOutlineOverlaps: false
+recipeProvider: googlefonts
+recipe:
+  ../fonts/ttf/Adire-Regular.ttf:
+    - postprocess: exec
+      exe: python3
+      args: ../scripts/stat_ital_link.py $in
