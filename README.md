@@ -30,7 +30,14 @@ The letters themselves are drawn by the Python scripts in `scripts/irawo/`. To d
 make draw
 ```
 
-`make test` checks the fonts with fontspector, and `make proof` makes HTML proofs in `out/proof/`.
+`make test` checks the fonts with fontspector's Google Fonts profile and stops if it finds a FAIL. The reports are
+written to `out/fontspector/`. It skips one check, `googlefonts/repo/dirname_matches_nameid_1`, because that check
+looks for the `ofl/adire/` folder of the google/fonts repository, and the fonts in this repository are in `fonts/ttf/`.
+
+`make proof` makes HTML proofs in `out/proof/`.
+
+GitHub Actions runs `make build` and `make test` on every push and pull request. The fonts and the fontspector reports
+are saved with each run, and the report is also shown on the run's summary page.
 
 ## Author
 

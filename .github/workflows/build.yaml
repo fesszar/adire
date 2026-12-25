@@ -1,0 +1,48 @@
+name: Build and check fonts
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions: {}
+
+jobs:
+  build:
+    name: Build and test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read # check out the repository
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      # requirements.txt was compiled with Python 3.14, so the build uses the same version.
+      - name: Set up Python 3.14
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.14"
+      - name: Set up fontspector
+        uses: fonttools/setup-fontspector@d53404291dc78a5a41cf76ea48e1d13a731fb812 # main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build fonts
+        run: make build
+      - name: Check with fontspector
+        run: make test
+      - name: Add the fontspector report to the run summary
+        if: always()
+        run: |
+          if [ -f out/fontspector/fontspector-report.md ]; then
+            cat out/fontspector/fontspector-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Save the fonts and reports
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: adire-fonts
+          path: |
+            fonts
+            out

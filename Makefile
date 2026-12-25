@@ -8,7 +8,7 @@ help:
 	@echo
 	@echo "  make build:  Builds the fonts from the UFO sources and places them in the fonts/ directory"
 	@echo "  make draw:   Draws the fonts again from the Python scripts in scripts/irawo/"
-	@echo "  make test:   Tests the fonts with fontspector"
+	@echo "  make test:   Tests the fonts with fontspector, and stops on any FAIL"
 	@echo "  make proof:  Creates HTML proof documents in the out/proof/ directory"
 	@echo
 
@@ -28,9 +28,14 @@ venv/touchfile: requirements.txt
 	. venv/bin/activate; pip install -Ur requirements.txt
 	touch venv/touchfile
 
+# googlefonts/repo/dirname_matches_nameid_1 is skipped because it checks the ofl/adire/ folder of the
+# google/fonts repository. The fonts here are in fonts/ttf/, so it can't pass in this repository.
+# It passes once the fonts are copied into ofl/adire/.
+FONTSPECTOR_SKIP=googlefonts/repo/dirname_matches_nameid_1
+
 test: build.stamp
 	which fontspector || (echo "fontspector not found. Please install it with 'cargo binstall fontspector'." && exit 1)
-	TOCHECK=$$(find fonts/ttf -type f 2>/dev/null); mkdir -p out/ out/fontspector; fontspector --profile googlefonts -l warn --full-lists --succinct --html out/fontspector/fontspector-report.html --ghmarkdown out/fontspector/fontspector-report.md --badges out/badges $$TOCHECK || echo '::warning file=sources/config.yaml,title=fontspector failures::The fontspector QA check reported errors in your font. Please check the generated report.'
+	TOCHECK=$$(find fonts/ttf -type f 2>/dev/null); mkdir -p out/ out/fontspector; fontspector --profile googlefonts -x $(FONTSPECTOR_SKIP) -e fail -l warn --full-lists --succinct --html out/fontspector/fontspector-report.html --ghmarkdown out/fontspector/fontspector-report.md --badges out/badges $$TOCHECK || (echo '::error file=sources/config.yaml,title=fontspector failures::fontspector reported a FAIL. The report is in out/fontspector/.' && exit 1)
 
 proof: venv build.stamp
 	which diff3proof || (echo "diff3proof not found. Please install it with 'cargo binstall diffenator3'." && exit 1)
