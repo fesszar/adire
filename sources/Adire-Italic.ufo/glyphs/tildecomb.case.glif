@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb.case" format="2">
+  <anchor x="0" y="0" name="_Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="105" y="69" type="qcurve"/>
+      <point x="183" y="69" type="line"/>
+      <point x="176" y="32"/>
+      <point x="122" y="0"/>
+      <point x="66" y="0" type="qcurve"/>
+      <point x="7" y="0"/>
+      <point x="-14" y="17" type="qcurve"/>
+      <point x="-36" y="17" type="line"/>
+      <point x="-34" y="28"/>
+      <point x="-34" y="35" type="qcurve"/>
+      <point x="-34" y="45"/>
+      <point x="-44" y="52"/>
+      <point x="-55" y="52" type="qcurve"/>
+      <point x="-71" y="52"/>
+      <point x="-85" y="38"/>
+      <point x="-89" y="17" type="qcurve"/>
+      <point x="-167" y="17" type="line"/>
+      <point x="-159" y="54"/>
+      <point x="-105" y="86"/>
+      <point x="-49" y="86" type="qcurve"/>
+      <point x="10" y="86"/>
+      <point x="30" y="69" type="qcurve"/>
+      <point x="52" y="69" type="line"/>
+      <point x="50" y="58"/>
+      <point x="50" y="51" type="qcurve"/>
+      <point x="50" y="41"/>
+      <point x="60" y="34"/>
+      <point x="72" y="34" type="qcurve"/>
+      <point x="88" y="34"/>
+      <point x="101" y="48"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>7c22ec291dc9f08de62598f7e2a16330db2678259b679a0854a221fce7e6b2c049a5f42e4d626c6f3e182de0bacc651a35bc173ccc89cdc37b04c1c9486429fd</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

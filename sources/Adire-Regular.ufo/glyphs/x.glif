@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="x" format="2">
+  <advance width="582"/>
+  <unicode hex="0078"/>
+  <anchor x="291" y="615" name="Anchor-0"/>
+  <anchor x="291" y="-55" name="Anchor-1"/>
+  <anchor x="431" y="0" name="Anchor-2"/>
+  <outline>
+    <contour>
+      <point x="435" y="0" type="line"/>
+      <point x="270" y="221" type="line"/>
+      <point x="76" y="0" type="line"/>
+      <point x="31" y="0" type="line"/>
+      <point x="249" y="248" type="line"/>
+      <point x="54" y="509" type="line"/>
+      <point x="-26" y="509" type="line"/>
+      <point x="-26" y="540" type="line"/>
+      <point x="147" y="540" type="line"/>
+      <point x="312" y="319" type="line"/>
+      <point x="506" y="540" type="line"/>
+      <point x="551" y="540" type="line"/>
+      <point x="333" y="292" type="line"/>
+      <point x="551" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w582l435+0l270+221l76+0l31+0l249+248l54+509l-26+509l-26+540l147+540l312+319l506+540l551+540l333+292l551+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

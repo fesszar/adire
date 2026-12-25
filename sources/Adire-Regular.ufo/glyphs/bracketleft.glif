@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketleft" format="2">
+  <advance width="340"/>
+  <unicode hex="005B"/>
+  <outline>
+    <contour>
+      <point x="70" y="-125" type="line"/>
+      <point x="70" y="789" type="line"/>
+      <point x="320" y="789" type="line"/>
+      <point x="320" y="764" type="line"/>
+      <point x="158" y="764" type="line"/>
+      <point x="158" y="-125" type="line"/>
+      <point x="320" y="-125" type="line"/>
+      <point x="320" y="-150" type="line"/>
+      <point x="70" y="-150" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w340l70-125l70+789l320+789l320+764l158+764l158-125l320-125l320-150l70-150|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

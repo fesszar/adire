@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccent" format="2">
+  <advance width="212"/>
+  <unicode hex="02D9"/>
+  <outline>
+    <contour>
+      <point x="50" y="615" type="line"/>
+      <point x="50" y="727" type="line"/>
+      <point x="162" y="727" type="line"/>
+      <point x="162" y="615" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w212l50+615l50+727l162+727l162+615|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

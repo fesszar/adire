@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Germandbls" format="2">
+  <advance width="785"/>
+  <unicode hex="1E9E"/>
+  <outline>
+    <contour>
+      <point x="87" y="31" type="line"/>
+      <point x="131" y="31" type="line"/>
+      <point x="264" y="719" type="line"/>
+      <point x="784" y="719" type="line"/>
+      <point x="779" y="691" type="line"/>
+      <point x="778" y="691" type="line"/>
+      <point x="543" y="388" type="line"/>
+      <point x="578" y="388" type="line"/>
+      <point x="678" y="388"/>
+      <point x="769" y="327"/>
+      <point x="769" y="257" type="qcurve"/>
+      <point x="769" y="229"/>
+      <point x="762" y="194" type="qcurve"/>
+      <point x="749" y="124"/>
+      <point x="688" y="39"/>
+      <point x="583" y="0"/>
+      <point x="503" y="0" type="qcurve"/>
+      <point x="312" y="0" type="line"/>
+      <point x="317" y="28" type="line"/>
+      <point x="508" y="28" type="line"/>
+      <point x="555" y="28"/>
+      <point x="612" y="56"/>
+      <point x="645" y="128"/>
+      <point x="658" y="194" type="qcurve"/>
+      <point x="664" y="221"/>
+      <point x="669" y="264"/>
+      <point x="669" y="281" type="qcurve"/>
+      <point x="669" y="327"/>
+      <point x="624" y="360"/>
+      <point x="573" y="360" type="qcurve"/>
+      <point x="351" y="360" type="line"/>
+      <point x="356" y="388" type="line"/>
+      <point x="427" y="388" type="line"/>
+      <point x="662" y="691" type="line"/>
+      <point x="363" y="691" type="line"/>
+      <point x="235" y="31" type="line"/>
+      <point x="278" y="31" type="line"/>
+      <point x="272" y="0" type="line"/>
+      <point x="81" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>14297aa5a0fd1224768ab025d2d243721a8d2bb8c437a4760df9d3e36bf982f8087c92f1cf26b683130b217953cf1b62f02e96dcce5e5e41a74065dc6c323882</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

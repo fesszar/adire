@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore" format="2">
+  <advance width="540"/>
+  <unicode hex="005F"/>
+  <outline>
+    <contour>
+      <point x="10" y="-150" type="line"/>
+      <point x="10" y="-122" type="line"/>
+      <point x="530" y="-122" type="line"/>
+      <point x="530" y="-150" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w540l10-150l10-122l530-122l530-150|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

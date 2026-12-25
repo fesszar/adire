@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance width="340"/>
+  <unicode hex="00AF"/>
+  <outline>
+    <contour>
+      <point x="50" y="615" type="line"/>
+      <point x="50" y="672" type="line"/>
+      <point x="290" y="672" type="line"/>
+      <point x="290" y="615" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w340l50+615l50+672l290+672l290+615|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb.case" format="2">
+  <anchor x="0" y="0" name="_Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="77" y="86" type="qcurve"/>
+      <point x="166" y="86" type="line"/>
+      <point x="157" y="40"/>
+      <point x="81" y="0"/>
+      <point x="0" y="0" type="qcurve"/>
+      <point x="-71" y="0"/>
+      <point x="-135" y="30"/>
+      <point x="-135" y="65" type="qcurve"/>
+      <point x="-135" y="75"/>
+      <point x="-133" y="86" type="qcurve"/>
+      <point x="-43" y="86" type="line"/>
+      <point x="-46" y="72"/>
+      <point x="-46" y="63" type="qcurve"/>
+      <point x="-46" y="45"/>
+      <point x="-22" y="32"/>
+      <point x="6" y="32" type="qcurve"/>
+      <point x="42" y="32"/>
+      <point x="70" y="54"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0q77+86l166+86o157+40o81+0q0+0o-71+0o-135+30q-135+65o-135+75q-133+86l-43+86o-46+72q-46+63o-46+45o-22+32q6+32o42+32o70+54|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

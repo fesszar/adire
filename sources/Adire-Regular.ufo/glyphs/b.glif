@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="b" format="2">
+  <advance width="701"/>
+  <unicode hex="0062"/>
+  <anchor x="361" y="615" name="Anchor-0"/>
+  <anchor x="361" y="-55" name="Anchor-1"/>
+  <anchor x="521" y="0" name="Anchor-2"/>
+  <outline>
+    <contour>
+      <point x="361" y="-6" type="qcurve"/>
+      <point x="81" y="-6" type="line"/>
+      <point x="81" y="729" type="line"/>
+      <point x="24" y="729" type="line"/>
+      <point x="24" y="760" type="line"/>
+      <point x="185" y="760" type="line"/>
+      <point x="185" y="546" type="line"/>
+      <point x="361" y="546" type="line"/>
+      <point x="462" y="546"/>
+      <point x="585" y="491"/>
+      <point x="641" y="369"/>
+      <point x="641" y="270" type="qcurve"/>
+      <point x="641" y="171"/>
+      <point x="585" y="49"/>
+      <point x="462" y="-6"/>
+    </contour>
+    <contour>
+      <point x="361" y="518" type="qcurve"/>
+      <point x="308" y="518"/>
+      <point x="240" y="496"/>
+      <point x="201" y="441"/>
+      <point x="185" y="344"/>
+      <point x="185" y="270" type="qcurve"/>
+      <point x="185" y="196"/>
+      <point x="201" y="99"/>
+      <point x="240" y="44"/>
+      <point x="308" y="22"/>
+      <point x="361" y="22" type="qcurve"/>
+      <point x="414" y="22"/>
+      <point x="482" y="44"/>
+      <point x="521" y="99"/>
+      <point x="537" y="196"/>
+      <point x="537" y="270" type="qcurve"/>
+      <point x="537" y="344"/>
+      <point x="521" y="441"/>
+      <point x="482" y="496"/>
+      <point x="414" y="518"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>682fa0a02dfe2f337dafada22deac0688836b19099f929b0071f3f6416f402417bee67abc37e4f9482ef471542400b61fd8ec889405ffe8aa589c0d8c65f257e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

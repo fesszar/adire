@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="B" format="2">
+  <advance width="825"/>
+  <unicode hex="0042"/>
+  <anchor x="423" y="743" name="Anchor-0"/>
+  <anchor x="423" y="-55" name="Anchor-1"/>
+  <anchor x="645" y="0" name="Anchor-2"/>
+  <outline>
+    <contour>
+      <point x="81" y="0" type="line"/>
+      <point x="81" y="31" type="line"/>
+      <point x="125" y="31" type="line"/>
+      <point x="125" y="688" type="line"/>
+      <point x="81" y="688" type="line"/>
+      <point x="81" y="719" type="line"/>
+      <point x="425" y="719" type="line"/>
+      <point x="533" y="719"/>
+      <point x="665" y="682"/>
+      <point x="725" y="600"/>
+      <point x="725" y="533" type="qcurve"/>
+      <point x="725" y="464"/>
+      <point x="661" y="382"/>
+      <point x="590" y="364" type="qcurve"/>
+      <point x="683" y="348"/>
+      <point x="765" y="263"/>
+      <point x="765" y="187" type="qcurve"/>
+      <point x="765" y="120"/>
+      <point x="701" y="37"/>
+      <point x="560" y="0"/>
+      <point x="445" y="0" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="229" y="28" type="line"/>
+      <point x="445" y="28" type="line"/>
+      <point x="509" y="28"/>
+      <point x="594" y="42"/>
+      <point x="641" y="77"/>
+      <point x="661" y="139"/>
+      <point x="661" y="187" type="qcurve"/>
+      <point x="661" y="234"/>
+      <point x="641" y="296"/>
+      <point x="594" y="331"/>
+      <point x="509" y="346"/>
+      <point x="445" y="346" type="qcurve"/>
+      <point x="229" y="346" type="line"/>
+    </contour>
+    <contour>
+      <point x="229" y="376" type="line"/>
+      <point x="425" y="376" type="line"/>
+      <point x="503" y="376"/>
+      <point x="588" y="402"/>
+      <point x="621" y="470"/>
+      <point x="621" y="533" type="qcurve"/>
+      <point x="621" y="596"/>
+      <point x="588" y="665"/>
+      <point x="503" y="691"/>
+      <point x="425" y="691" type="qcurve"/>
+      <point x="229" y="691" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>a69ae7eb9a4c49a1a4248a56954549af41f1696449d324784ac64d2f17aac0cc842116049eb6b76332d7e2679965e2d16b579067afef047b5dc4a788697a81b3</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

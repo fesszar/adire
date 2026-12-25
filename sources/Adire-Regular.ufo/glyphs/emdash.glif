@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emdash" format="2">
+  <advance width="1000"/>
+  <unicode hex="2014"/>
+  <outline>
+    <contour>
+      <point x="30" y="256" type="line"/>
+      <point x="30" y="284" type="line"/>
+      <point x="970" y="284" type="line"/>
+      <point x="970" y="256" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w1000l30+256l30+284l970+284l970+256|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

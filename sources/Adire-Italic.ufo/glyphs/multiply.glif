@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="multiply" format="2">
+  <advance width="540"/>
+  <unicode hex="00D7"/>
+  <outline>
+    <contour>
+      <point x="273" y="270" type="line"/>
+      <point x="145" y="490" type="line"/>
+      <point x="244" y="490" type="line"/>
+      <point x="335" y="334" type="line"/>
+      <point x="487" y="490" type="line"/>
+      <point x="585" y="490" type="line"/>
+      <point x="372" y="270" type="line"/>
+      <point x="500" y="50" type="line"/>
+      <point x="401" y="50" type="line"/>
+      <point x="310" y="206" type="line"/>
+      <point x="158" y="50" type="line"/>
+      <point x="60" y="50" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w540l273+270l145+490l244+490l335+334l487+490l585+490l372+270l500+50l401+50l310+206l158+50l60+50|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

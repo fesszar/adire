@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dottedcircle" format="2">
+  <advance width="595"/>
+  <unicode hex="25CC"/>
+  <anchor x="297" y="615" name="Anchor-0"/>
+  <anchor x="297" y="-55" name="Anchor-1"/>
+  <anchor x="425" y="0" name="Anchor-2"/>
+  <outline>
+    <contour>
+      <point x="50" y="187" type="line"/>
+      <point x="50" y="233" type="line"/>
+      <point x="96" y="233" type="line"/>
+      <point x="96" y="187" type="line"/>
+    </contour>
+    <contour>
+      <point x="499" y="233" type="line"/>
+      <point x="545" y="233" type="line"/>
+      <point x="545" y="187" type="line"/>
+      <point x="499" y="187" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="307" type="line"/>
+      <point x="50" y="307" type="line"/>
+      <point x="50" y="353" type="line"/>
+      <point x="96" y="353" type="line"/>
+    </contour>
+    <contour>
+      <point x="545" y="307" type="line"/>
+      <point x="499" y="307" type="line"/>
+      <point x="499" y="353" type="line"/>
+      <point x="545" y="353" type="line"/>
+    </contour>
+    <contour>
+      <point x="484" y="411" type="line"/>
+      <point x="438" y="411" type="line"/>
+      <point x="438" y="457" type="line"/>
+      <point x="484" y="457" type="line"/>
+    </contour>
+    <contour>
+      <point x="214" y="517" type="line"/>
+      <point x="260" y="517" type="line"/>
+      <point x="260" y="471" type="line"/>
+      <point x="214" y="471" type="line"/>
+    </contour>
+    <contour>
+      <point x="334" y="471" type="line"/>
+      <point x="334" y="517" type="line"/>
+      <point x="380" y="517" type="line"/>
+      <point x="380" y="471" type="line"/>
+    </contour>
+    <contour>
+      <point x="260" y="69" type="line"/>
+      <point x="260" y="23" type="line"/>
+      <point x="214" y="23" type="line"/>
+      <point x="214" y="69" type="line"/>
+    </contour>
+    <contour>
+      <point x="380" y="23" type="line"/>
+      <point x="334" y="23" type="line"/>
+      <point x="334" y="69" type="line"/>
+      <point x="380" y="69" type="line"/>
+    </contour>
+    <contour>
+      <point x="438" y="83" type="line"/>
+      <point x="438" y="129" type="line"/>
+      <point x="484" y="129" type="line"/>
+      <point x="484" y="83" type="line"/>
+    </contour>
+    <contour>
+      <point x="110" y="129" type="line"/>
+      <point x="156" y="129" type="line"/>
+      <point x="156" y="83" type="line"/>
+      <point x="110" y="83" type="line"/>
+    </contour>
+    <contour>
+      <point x="156" y="457" type="line"/>
+      <point x="156" y="411" type="line"/>
+      <point x="110" y="411" type="line"/>
+      <point x="110" y="457" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>81fb94fc89185010c0bd41fa2203abc8439a5d70720ad788e59ae5e12a077367d062a6c34d10e39b07051f91ef4c3549538bc8067a38b997fbb34725ee276737</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

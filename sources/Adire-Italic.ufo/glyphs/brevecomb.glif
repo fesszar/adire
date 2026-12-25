@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb" format="2">
+  <unicode hex="0306"/>
+  <anchor x="0" y="0" name="_Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="157" y="140" type="line"/>
+      <point x="143" y="64"/>
+      <point x="70" y="0"/>
+      <point x="0" y="0" type="qcurve"/>
+      <point x="-56" y="0"/>
+      <point x="-109" y="41"/>
+      <point x="-109" y="88" type="qcurve"/>
+      <point x="-109" y="110"/>
+      <point x="-103" y="140" type="qcurve"/>
+      <point x="-25" y="140" type="line"/>
+      <point x="-31" y="107"/>
+      <point x="-31" y="90" type="qcurve"/>
+      <point x="-31" y="68"/>
+      <point x="-12" y="52"/>
+      <point x="10" y="52" type="qcurve"/>
+      <point x="31" y="52"/>
+      <point x="56" y="67"/>
+      <point x="72" y="105"/>
+      <point x="79" y="140" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>89fdaea68ab5b9914b5760706ba5348a7365e720ab8539f4a86bf58405a61c37b29f9cbb497fc682d0b015f66cd88dca69feae44934e7486aa106b32b50659bc</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

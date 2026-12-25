@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="357"/>
+  <unicode hex="0142"/>
+  <outline>
+    <contour>
+      <point x="215" y="167" type="line"/>
+      <point x="215" y="166"/>
+      <point x="215" y="164" type="qcurve"/>
+      <point x="215" y="107"/>
+      <point x="232" y="46"/>
+      <point x="277" y="22"/>
+      <point x="319" y="22" type="qcurve"/>
+      <point x="319" y="-6" type="line"/>
+      <point x="207" y="-6"/>
+      <point x="111" y="72"/>
+      <point x="111" y="164" type="qcurve"/>
+      <point x="111" y="165"/>
+      <point x="111" y="166" type="qcurve"/>
+      <point x="111" y="312" type="line"/>
+      <point x="49" y="304" type="line"/>
+      <point x="49" y="328" type="line"/>
+      <point x="111" y="336" type="line"/>
+      <point x="111" y="729" type="line"/>
+      <point x="54" y="729" type="line"/>
+      <point x="54" y="760" type="line"/>
+      <point x="215" y="760" type="line"/>
+      <point x="215" y="350" type="line"/>
+      <point x="277" y="359" type="line"/>
+      <point x="277" y="335" type="line"/>
+      <point x="215" y="326" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>83566daba5cc829506af6de5a34972e5ba3e8d7d33bf989ab54ecf06d1c1031a676f37ba383156430a354e5849186459769e84acd8388ec9257e327c50df29c0</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

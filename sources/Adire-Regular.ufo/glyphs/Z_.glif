@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Z" format="2">
+  <advance width="662"/>
+  <unicode hex="005A"/>
+  <anchor x="331" y="743" name="Anchor-0"/>
+  <anchor x="331" y="-55" name="Anchor-1"/>
+  <anchor x="511" y="0" name="Anchor-2"/>
+  <outline>
+    <contour>
+      <point x="31" y="0" type="line"/>
+      <point x="31" y="28" type="line"/>
+      <point x="509" y="691" type="line"/>
+      <point x="31" y="691" type="line"/>
+      <point x="31" y="719" type="line"/>
+      <point x="631" y="719" type="line"/>
+      <point x="631" y="691" type="line"/>
+      <point x="153" y="28" type="line"/>
+      <point x="631" y="28" type="line"/>
+      <point x="631" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w662l31+0l31+28l509+691l31+691l31+719l631+719l631+691l153+28l631+28l631+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
